@@ -1,0 +1,25 @@
+{
+    "name": "chenbool/etcd",
+    "description": "Etcd v3 PHP Client - Service registration and discovery",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["etcd", "service-discovery", "microservice"],
+    "homepage": "https://github.com/chenbool/etcd-php",
+    "authors": [
+        {
+            "name": "chenbool",
+            "email": "30024167@qq.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^6.0 || ^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "chenbool\\extra\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
